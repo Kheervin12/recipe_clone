@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: grey;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3e5d8;
+  font-family: "Outfit", sans-serif;
+  padding: 40px 20px;
+}
+
+.card {
+  width: 700px;
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 40px;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+
+.image-container {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.recipe-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+div {
+  margin-bottom: 30px;
+}
+
+hr {
+  margin-bottom: 25px;
+  color: rgb(236, 231, 231);
+}
+
+.recipe-title {
+  font-family: "Young Serif", serif;
+  font-size: 45px;
+  font-weight: bolder;
+  color: #535150;
+  padding-bottom: 25px;
+}
+
+.description p {
+  font-size: 16px;
+}
+
+p {
+  font-size: 16px;
+}
+
+li {
+  color: grey;
+  margin-bottom: 10px;
+}
+
+span {
+  font-weight: bold;
+  color: rgb(95, 91, 91);
+}
+
+.preparation-time {
+  background-color: #f9f0e6;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.preparation-time h1 {
+  font-family: "Young Serif", serif;
+  font-size: 24px;
+  color: #7a284e;
+  margin-bottom: 15px;
+}
+
+.preparation-time ul {
+  padding-left: 20px;
+}
+
+.ingredients h1 {
+  font-family: "Young Serif", serif;
+  font-size: 35px;
+  color: #80254f;
+  margin-bottom: 15px;
+}
+
+.ingredients ul {
+  padding-left: 20px;
+}
+
+.instructions h1 {
+  font-family: "Young Serif", serif;
+  font-size: 35px;
+  color: #7a284e;
+  margin-bottom: 15px;
+}
+
+.instructions ol {
+  padding-left: 30px;
+  font-size: 15px;
+}
+
+.instructions ol li::marker {
+    color: #7a284e;
+    font-weight: bolder;
+    font-size: 16px;
+}
+
+.nutrition h1 {
+  font-family: "Young Serif", serif;
+  font-size: 35px;
+  color: #7a284e;
+  margin-bottom: 15px;
+}
+
+.nutrition p {
+  margin-bottom: 15px;
+}
+
+.nutrition table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nutrition th,
+.nutrition td {
+  padding: 8px;
+  padding-left: 30px;
+  text-align: left;
+}
+
+.nutrition th {
+  color: #7a284e;
+}
+
+.value {
+  font-weight: bold;
+  color: #7a284e;
+}
+
+.body {
+  font-weight: bold;
+  color: grey;
+}
+
+td {
+  border-bottom: 0.1px solid #e2d7dc;
+}
+
+.value1 {
+  font-weight: bold;
+  color: #7a284e;
+  border: none;
+}
+
+.body1 {
+  font-weight: bold;
+  color: grey;
+  border: none;
+}
